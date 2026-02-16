@@ -1,0 +1,39 @@
+# ── Core LangChain / LangGraph ─────────────────────────────────────────────
+# NOTE: graph.py uses a custom tool_node so it works with langgraph 0.0.20+
+# If you upgrade to langgraph >=0.1.0 you can optionally switch to the
+# built-in ToolNode from langgraph.prebuilt, but it is NOT required.
+langchain>=0.2.5,<0.3
+langchain-openai>=0.1.8,<0.2
+langchain-core>=0.2.10,<0.3
+langgraph>=0.1.0,<0.3
+
+# ── UI ─────────────────────────────────────────────────────────────────────
+streamlit==1.30.0
+streamlit-aggrid==0.3.4
+
+# ── Data Processing ────────────────────────────────────────────────────────
+pandas==2.1.4
+openpyxl==3.1.2
+xlrd==2.0.1
+numpy==1.26.3
+
+# ── Visualisation ──────────────────────────────────────────────────────────
+matplotlib==3.8.2
+seaborn==0.13.1
+plotly==5.18.0
+
+# ── Document Generation ────────────────────────────────────────────────────
+reportlab==4.0.9
+python-pptx==0.6.23
+fpdf2==2.7.7
+Pillow==10.2.0
+
+# ── HTTP & APIs ────────────────────────────────────────────────────────────
+requests==2.31.0
+httpx==0.26.0
+
+# ── Utilities ──────────────────────────────────────────────────────────────
+python-dotenv==1.0.0
+pydantic==2.5.3
+typing-extensions==4.9.0
+scipy==1.11.4
